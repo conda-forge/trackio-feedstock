@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: trackio
-  version: "0.47.0"
+  version: "0.47.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/gradio-app/trackio/archive/refs/tags/trackio@${{ version }}.tar.gz
-  sha256: ef710fbd6948b1e0b6cbc46d1c82da0551b2cdae1bc9fb798968ab5be7a28754
+  sha256: cb4505152a643451b1f6aec53f409aabf68149853bc017924f0f38e3feb2b4f3
 
 build:
   noarch: python
